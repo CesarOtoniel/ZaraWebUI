@@ -381,7 +381,7 @@ Unexpected state changes can trigger real station automation actions.
 
 ## Author
 
-Cesar Guevara — Broadcast Engineering and Radio Automation.
+Cesar Guevara — Broadcast Engineering and Radio Automation. Made with ChatGPT.
 
 ## Disclaimer
 
